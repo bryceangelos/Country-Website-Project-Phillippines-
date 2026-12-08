@@ -1,6 +1,15 @@
 nav{
   padding: 5px;
 }
+
+.card{
+  margin:5px;
+  border:solid 1px black;
+  background-color: black;
+  color: white;
+  text-align: center;
+}
+
 nav a{
   color:black;
   margin:0 10px 0 10px;
@@ -11,12 +20,13 @@ nav a{
 }
 
 img{
-  height: 100%;
-  width: 100%;
-  align-items: center;
-  
+  width:50%;  
 }
 
 h2{
   text-align: center;
+}
+
+p{
+  padding:20px;
 }
