@@ -3,7 +3,7 @@ nav{
 }
 
 .card{
-  margin:5px;
+  margin:5px ;
   border:solid 1px black;
   background-color: black;
   color: white;
@@ -17,6 +17,8 @@ nav a{
   width:15%;
   text-align:center;
   text-decoration:none;
+  background:black;
+  color: white;
 }
 
 img{
