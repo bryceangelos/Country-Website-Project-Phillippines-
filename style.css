@@ -3,11 +3,24 @@ nav{
 }
 
 .card{
-  margin:5px ;
+  flex:1;
+  margin:20px;
   border:solid 1px black;
-  background-color: black;
-  color: white;
+}
+
+h3{
+  text-align:center;
+  background-color:black;
+  color:white;
+  padding:10px;  
+  margin:0px;
+}
+.header{
+  height:100px;
+  background-color:black;
+  color:white;
   text-align: center;
+  
 }
 
 nav a{
@@ -22,7 +35,7 @@ nav a{
 }
 
 img{
-  width:50%;  
+  width:100%;  
 }
 
 h2{
@@ -32,6 +45,25 @@ h2{
 p{
   padding:20px;
 }
+
+.container{
+  display:flex;
+  padding:2px;
+}
+
+#leftpanel{
+  flex:1px;  
+} 
+
+#rightpanel{
+  flex:1px;
+  font-size:25px;
+}
+
+.container{
+  display:flex;
+}
+
 
 
 
